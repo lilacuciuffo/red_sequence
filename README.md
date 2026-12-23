@@ -9,7 +9,7 @@ The goal of this project is to detect galaxy clusters through their early-type g
 
 
 
-# Repository Content
+# documents' repository 
 
 catalogs.zip: Contains three catalogs from SDSS, which correspond to three different galaxy clusters (A2219, A1835 and RXC J0032.1+1808). 
 
